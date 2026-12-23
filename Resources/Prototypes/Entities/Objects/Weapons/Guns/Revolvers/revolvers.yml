@@ -182,7 +182,7 @@
       params:
         volume: 2.25
   - type: StaticPrice
-    price: 1500 # Botany can shit these out like candy, but let's see how it goes
+    price: 10 # Botany can shit these out like candy, but let's see how it goes
 
 - type: entity
   parent: WeaponRevolverPython
